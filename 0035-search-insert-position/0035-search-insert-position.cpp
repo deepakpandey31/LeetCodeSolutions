@@ -2,7 +2,8 @@ class Solution {
 public:
     int searchInsert(vector<int>& nums, int target) {
         int a = 0, b = nums.size() - 1;
-        while (a <= b) {
+        while (a <= b)
+         {
             int m = a + (b - a) / 2;
             if (target == nums[m])
                 return m;
